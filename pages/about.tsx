@@ -1,11 +1,11 @@
 import { BentoBoxGridItem } from "../components/BentoItemBox";
 import Layout from "../components/Layout";
-import { SiCss,
-SiHtml5,
-SiReact, SiTailwindcss, SiJira, SiLinear, SiDjango, SiEmberdotjs, SiNodedotjs, SiTypescript, SiJavascript, SiUnity, SiBlazor, SiPostgresql, SiPostman, SiDocker, SiPython, SiFigma, SiStorybook, SiCplusplus, SiArduino } from "react-icons/si";
+import {
+    SiCss, SiHtml5, SiReact, SiTailwindcss, SiJira, SiLinear, SiDjango, SiEmberdotjs, SiNodedotjs, SiTypescript, SiJavascript, SiUnity, SiBlazor, SiPostgresql, SiPostman, SiDocker, SiPython, SiFigma, SiStorybook, SiCplusplus, SiArduino, SiCursor, SiAutodeskrevit, SiGit, SiAutodesk, SiMqtt
+} from "react-icons/si";
 import SkillBadge from "../components/SkillBadge";
 import { GithubBox, LinkedInBox, HomeBox, CSharpSkillBadge } from "../components/BoxUtil";
-import { FaUserGraduate, FaCheese, FaDumbbell, FaHardHat, FaSign } from "react-icons/fa";
+import { FaUserGraduate, FaCheese, FaDumbbell, FaHardHat, FaSign, FaRobot } from "react-icons/fa";
 
 export default function AboutPage() {
 
@@ -125,6 +125,7 @@ LinkedInBox(),
                         <SkillBadge icon={<SiNodedotjs size={18} color="#5FA04E" />} label="NODE.JS" />
                         <SkillBadge icon={<SiPostgresql size={18} color="#4169E1" />} label="POSTGRES" />
                         <SkillBadge label="ASP.NET" />
+                        <SkillBadge icon={<SiMqtt size={18} color="#660066" />} label="MQTT" />
              
                     </div>
                 </div>
@@ -158,8 +159,13 @@ LinkedInBox(),
                    <SkillBadge icon={<SiFigma size={18} color="#F24E1E" />} label="FIGMA" />
                    <SkillBadge icon={<SiStorybook size={18} color="#FF4785" />} label="STORYBOOK" />
                    <SkillBadge icon={<SiPostman size={18} color="#FF6C37" />} label="POSTMAN" />
-                   <SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "Arduino" />
-
+                   <SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "ARDUINO" />
+                   <SkillBadge icon={<SiCursor size={18} color="#000000" />} label="CURSOR" />
+                   <SkillBadge icon={<SiAutodeskrevit size={18} color="#186BFF" />} label="REVIT" />
+                   <SkillBadge icon={<SiAutodesk size={18} color="#000000" />} label="NAVISWORKS" />
+                   <SkillBadge icon={<SiGit size={18} color="#F03C2E" />} label="GIT" />
+                   <SkillBadge icon={<FaRobot size={18} color="#000000" />} label="AI" />
+           
                </div>
             </div> 
         ), 
