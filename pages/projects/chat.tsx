@@ -3,7 +3,7 @@ import Layout from "../../components/Layout";
 import { SiNodedotjs, SiReact } from "react-icons/si";
 import SkillBadge from "../../components/SkillBadge";
 import { GithubBox, LinkedInBox, NavBox } from "../../components/BoxUtil";
-import ImageCarousel from "../../components/ImageCarousel";
+import { ImageCarousel } from "../../components/ImageCarousel";
 
 export default function ChatPage() {
 

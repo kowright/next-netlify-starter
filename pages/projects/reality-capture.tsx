@@ -24,12 +24,12 @@ export default function RealityCapturePage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">REALITY CAPTURE</h2>
+                    <h2 className="text-4xl font-black mb-2">REALITY CAPTURE</h2>
 
-                    <p className="flex-1 text-white">2017, 2021</p>
+                    <p className="flex-1">2016-17, 2021</p>
                 </>
             ),
         },
@@ -39,7 +39,7 @@ export default function RealityCapturePage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-2", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div className='space-y-2'>
                     <h2 className="text-xl font-semibold text">IMPACT</h2>
@@ -53,7 +53,7 @@ export default function RealityCapturePage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
 
@@ -72,31 +72,31 @@ export default function RealityCapturePage() {
             ),
         },
 
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
         LinkedInBox(true),
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHY</h2>
+                    <h2 className="text-xl font-semibold mb-2">WHY</h2>
 
-                    <p className="text-white">
+                    <p>
                         Traditional surveying and documentation methods can miss detail, lack spatial context, or become outdated quickly.
                     </p>
-                    <p className="text-white">
+                    <p>
                         Accurate existing-conditions data is essential for renovation, infrastructure planning, and coordination across disciplines.
                     </p>
 
-                    <p className="text-white">
+                    <p>
                         Facilitated coordination between subcontractors, designers, ownership and other team members to validate design intent and constructability.
 
                     </p>
-                    <p className="text-white">
+                    <p>
                         Historical structures require precise documentation to preserve their current state and inform future restoration efforts.
                     </p>
-                    <p className="text-white">
+                    <p>
                         Teams benefit from visual, data-rich models that improve understanding beyond field notes and 2D drawings.
                     </p>
                 </div>
@@ -108,7 +108,7 @@ export default function RealityCapturePage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold">WHAT</h2>

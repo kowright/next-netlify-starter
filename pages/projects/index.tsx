@@ -1,9 +1,9 @@
 import { BentoBoxGridItem } from "../../components/BentoItemBox"
 import Layout from "../../components/Layout";
-import ImageCarousel from "../../components/ImageCarousel";
-import { CSharpSkillBadge, HomeBox, LinkedInBox } from "../../components/BoxUtil";
+import { ImageCarousel } from "../../components/ImageCarousel";
+import { CSharpSkillBadge, HomeBox, GithubBox } from "../../components/BoxUtil";
 import SkillBadge from "../../components/SkillBadge";
-import { SiReact, SiTailwindcss, SiTypescript, SiNodedotjs, SiJavascript, SiNextdotjs, SiUnity, SiAutodesk, SiAutodeskrevit, SiAutodeskmaya, SiSketchup, SiTrimble, SiArduino, SiMqtt, SiEclipsemosquitto } from "react-icons/si";
+import { SiReact, SiTailwindcss, SiTypescript, SiNodedotjs, SiJavascript, SiNextdotjs, SiUnity, SiAutodesk, SiAutodeskrevit, SiAutodeskmaya, SiSketchup, SiTrimble, SiArduino, SiMqtt, SiEclipsemosquitto, SiCplusplus, SiPython } from "react-icons/si";
 import PageLinkIcon from "../../components/PageLinkIcon";
 
 export default function ProjectsPage() {
@@ -13,10 +13,94 @@ export default function ProjectsPage() {
         {
             colSpanClass: "col-span-2 md:col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2",
             content: (
+                <div className="flex flex-col h-full relative group/card" >
+                    <PageLinkIcon />
+                    < h2 className="text-xl font-bold mb-2" >
+                        SMART BUILDING FACILITY OPERATOR
+                    </h2>
+                    < div className="flex flex-row flex-1 min-h-0 min-w-0" >
+
+                        <div className="flex-1 min-w-0 rounded-lg overflow-hidden">
+                            <ImageCarousel imageSources={['/facilityoperator/operator1.gif']} />
+                        </div>
+
+                        < div className="flex flex-col gap-1 ml-1 items-end justify-evenly" >
+                            <SkillBadge icon={< SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />
+                            <SkillBadge icon={<SiPython size={18} color="#3776AB" />} label="PYTHON" />
+                            <SkillBadge icon={
+                                <SiEclipsemosquitto size={18} color="#3C5280" />} label="MOSQUITTO" />
+                            <CSharpSkillBadge />
+                        </div>
+
+                    </div>
+
+                    < p className="text-gray-600">Interactive operator HUD for monitoring physical assets.</p>
+
+
+                </div>
+            ),
+            href: './projects/smart-operator',
+            ariaLabel: 'View Smart Building Facility Operator Page',
+        },
+
+        {
+            colSpanClass: "col-span-2 md:col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2",
+            content: (
+                <div className="flex flex-col h-full relative group/card" >
+                    <PageLinkIcon />
+                    < h2 className="text-xl font-bold mb-2" >
+                        BIDIRECTION DIGITAL TWIN
+                    </h2>
+                    < div className="flex flex-row flex-1 min-h-0 min-w-0" >
+
+                        <div className="flex-1 min-w-0 rounded-lg overflow-hidden">
+                            <ImageCarousel imageSources={['./bidirectional/bidir2.gif']} />
+                        </div>
+
+                        < div className="flex flex-col gap-1 ml-1 items-end justify-evenly" >
+                            <SkillBadge icon={< SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />
+                            <SkillBadge icon={<SiArduino size={18} color="#00878F" />} label="ARDUINO" />
+                            <SkillBadge icon={<SiMqtt size={18} color="#660066" />} label="MQTT" />
+                            <SkillBadge icon={
+                                <SiEclipsemosquitto size={18} color="#3C5280" />} label="MOSQUITTO" />
+                            <SkillBadge icon={<SiCplusplus size={18} color="#A8B9CC" />} label="C++" />
+
+                        </div>
+
+                    </div>
+
+                    < p className="text-gray-600">2 way control between a physical mechanism and a 3D environment. </p>
+
+
+                </div>
+            ),
+            href: './projects/bidirectional',
+            ariaLabel: 'View Bidirectional Spatial Computing Bridge Project Page',
+        },
+
+        GithubBox(),
+
+
+        {
+            colSpanClass: "col-span-2 lg:col-span-4 md:col-span-2", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-orange-400',
+            content: (
+                <div className='flex items-center justify-center h-full'>
+                    <h2 className="text-4xl font-black mb-2 text-center">PROJECTS</h2>
+                </div>
+            ),
+        },
+
+        HomeBox(true),
+
+
+
+        {
+            colSpanClass: "col-span-2 md:col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2",
+            content: (
                 <div className= "flex flex-col h-full relative group/card" >
                 <PageLinkIcon />
                 < h2 className="text-xl font-bold mb-2" >
-                Room Temperature Digital Twin
+                ROOM TEMPERATURE DIGITAL TWIN
                 </h2>
                 < div className="flex flex-row flex-1 min-h-0 min-w-0" >
 
@@ -26,10 +110,11 @@ export default function ProjectsPage() {
 
         < div className = "flex flex-col gap-1 ml-1 items-end justify-evenly" >
         <SkillBadge icon={< SiUnity size = { 18} color = "#FFFFFF" />} label = "UNITY" invert />
-    <SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "Arduino" />
+    <SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "ARDUINO" />
     <SkillBadge icon={ <SiMqtt size = { 18 } color = "#660066" />} label = "MQTT" />
     <SkillBadge icon={
-        <SiEclipsemosquitto size = { 18 } color = "#3C5280" />} label = "Mosquitto" />
+                                <SiEclipsemosquitto size={18} color="#3C5280" />} label="MOSQITTO" />
+
             </div>
 
             </div>
@@ -70,7 +155,7 @@ href: './projects/roomTemp',
                    
                 </div>
                
-                <p className="text-black">Web & mobile app for a multiplayer card game.</p> 
+                <p className="text-gray-600">Web & mobile app for a multiplayer card game.</p> 
 
 
             </div>
@@ -82,18 +167,7 @@ href: './projects/roomTemp',
 
  
 
- LinkedInBox(true), 
 
-        {
-            colSpanClass: "col-span-2 lg:col-span-4 md:col-span-2", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-orange-400',
-        content: ( 
-            <div className='flex items-center justify-center h-full'> 
-                <h2 className="text-4xl font-black mb-2 text-center">PROJECTS</h2>
-            </div> 
-        ), 
-    },
-
-     HomeBox(true),
 
 {
     colSpanClass: "col-span-2 md:col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2",
@@ -222,7 +296,7 @@ href: './projects/minimap',
 
                     </div>
 
-                    <p className="text-gray-600">Overlaying 3D models on their real work counterparts.</p>
+                    <p className="text-gray-600">Overlaying 3D models on their real world counterparts.</p>
 
 
                 </div>
@@ -420,7 +494,7 @@ href: './projects/minimap',
 
                     </div>
 
-                    <p className="text-gray-600">Scanning built environments and digitizing them.</p>
+                    <p className="text-gray-600">Laser scanning built environments and digitizing them.</p>
 
 
                 </div>

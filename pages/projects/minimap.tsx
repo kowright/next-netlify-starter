@@ -26,18 +26,18 @@ export default function MinimapPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">MINIMAP</h2>
+                    <h2 className="text-4xl font-black mb-2">MINIMAP</h2>
 
-                    <p className="flex-1 text-white">2021-22</p>
+                    <p className="flex-1">2021-22</p>
                 </>
             ),
         },
        
         {
-            colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
 
@@ -57,7 +57,7 @@ export default function MinimapPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold">IMPACT</h2>
@@ -68,36 +68,36 @@ export default function MinimapPage() {
 
 
 
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
         LinkedInBox(true),
 
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHAT</h2>
+                    <h2 className="text-xl font-semibold mb-2">WHAT</h2>
                     <div className='lg:space-y-4 space-y-2'>
 
-                    <p className="text-white">Designed and developed a 3D interactive map.
+                    <p>Designed and developed a 3D interactive map.
 
                         Key functionality included:</p>
 
-                    <p className="text-white"><span className="underline">Multi-view map: </span>
+                    <p><span className="underline">Multi-view map: </span>
                             World view (entire 3D scene above the plane)
                         Building view (localized 3D structure when plane is flipped over)
                         Floor view (localized 2D floorplan of world or building)
                     </p>
-                    <p className="text-white"><span className="underline">Dual-dimension switching: </span>
+                    <p><span className="underline">Dual-dimension switching: </span>
                     3D to 2D transitions based on map axis orientation to show 3D when map is parallel to ground and 2D when perpendicular</p>
-                    <p className="text-white"><span className="underline">Dual-display modes: </span>
+                    <p><span className="underline">Dual-display modes: </span>
                             Transparent vs. solid/opague rendering</p>
-                    <p className="text-white"><span className="underline">User context features: </span>
+                    <p><span className="underline">User context features: </span>
                         Live player location tracking on all views, dimensions and displays
                         User generated bookmarked location tracking
                     </p>
-                    <p className="text-white"><span className="underline">Interaction design: </span>
+                    <p><span className="underline">Interaction design: </span>
                         Minimal-button input system for intuitive control
                         Physical movement of map for different views and dimensions for intuivive control
                             Drag-and-relocate functionality, similar to Google Maps-style repositioning</p>
@@ -120,7 +120,7 @@ export default function MinimapPage() {
  
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black mb-2">WHY</h2>

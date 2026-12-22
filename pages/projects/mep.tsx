@@ -11,6 +11,7 @@ export default function MEPPage() {
     const building1700 = "https://res.cloudinary.com/drqmbimij/video/upload/v1774655694/4DVideoof1770_s6ur9e.mp4";
     
     const projectsForBentoGrid: BentoBoxGridItem[] = [
+        // TODO: change STACK to more coordination stuff like Bluebeam and Microsoft Word or whatever it was 
         {
             colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-3",
             content: (
@@ -24,12 +25,12 @@ export default function MEPPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white">MEP COORDINATION & SIMULATIONS</h2>
+                    <h2 className="text-4xl font-black">MEP COORDINATION & SIMULATION</h2>
 
-                    <p className="flex-1 text-white">2019-2021</p>
+                    <p className="flex-1">2019-2021</p>
                 </>
             ),
         },
@@ -51,7 +52,7 @@ export default function MEPPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
 
@@ -68,32 +69,32 @@ export default function MEPPage() {
             ),
         },
 
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
-                    <h2 className="text-xl font-semibold mb-2 text-white">SOLUTION</h2>
+                    <h2 className="text-xl font-semibold mb-2">SOLUTION</h2>
                 
 
 
-                    <p className="text-white">
+                    <p>
                         Led MEP coordination by integrating mechanical, electrical, plumbing, architectural, structural, fire protection 3D models and more into a unified 3D environment.
                     </p>
-                    <p className="text-white">
+                    <p>
                         Established protocols, ran meetings, managed model intake, ran clash detection on models and performed quality control checks on 3D models before creating final drawings.
                         </p>
            
-                    <p className="text-white">
+                    <p>
                             Facilitated coordination between subcontractors, designers, ownership and other team members to validate design intent and constructability.
 
                     </p>
-                    <p className="text-white">
+                    <p>
                             Developed and presented a 4D simulation (3D and time) for a renovation of a office building project in Washington, DC, illustrating construction sequencing from demolition through the new build out by linking schedule activities to model elements.
                         </p>
-                        <p className="text-white">
+                        <p>
                             Enabled stakeholders to visually track progress and better understand construction phasing compared to traditional schedule gantt charts.
                         </p>
                 </div>
@@ -105,7 +106,7 @@ export default function MEPPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 xl:row-span-2", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 xl:row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold text-black mb-2 gap-2">CHALLENGE</h2>

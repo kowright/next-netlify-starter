@@ -3,7 +3,7 @@ import Layout from "../../components/Layout";
 import { SiAutodeskmaya, SiAutodeskrevit, SiSketchup, SiAutocad, SiAutodesk, SiUnity, SiHoudini, SiBlender } from "react-icons/si";
 import SkillBadge from "../../components/SkillBadge";
 import { NavBox } from "../../components/BoxUtil";
-import ImageCarousel from "../../components/ImageCarousel";
+import { ImageCarousel } from "../../components/ImageCarousel";
 
 export default function ModelingPage() {
 
@@ -33,20 +33,20 @@ export default function ModelingPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">2D/3D MODELING</h2>
+                    <h2 className="text-4xl font-black mb-2">2D/3D MODELING</h2>
 
-                    <p className="flex-1 text-white">2011+</p>
+                    <p className="flex-1">2011+</p>
                 </>
             ),
         },
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'Go to Projects', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'Go to Projects'),
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">STACK</h2>
@@ -72,17 +72,17 @@ export default function ModelingPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHAT</h2>
-                    <p className="text-white">These are examples of 2D & 3D models that I have created over the years. Some software were used to enhance the effect or environment of the models, not the inherent construction of the model itself.</p>
+                    <h2 className="text-xl font-semibold mb-2">WHAT</h2>
+                    <p>These are examples of 2D & 3D models that I have created over the years. Some software were used to enhance the effect or environment of the models, not the inherent construction of the model itself.</p>
 
                 </div>
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black mb-2">WHY</h2>
@@ -93,7 +93,7 @@ export default function ModelingPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">IMPACT</h2>

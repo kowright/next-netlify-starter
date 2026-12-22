@@ -25,19 +25,19 @@ export default function IndustrialARPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">INDUSTRIAL AR</h2>
+                    <h2 className="text-4xl font-black mb-2">INDUSTRIAL AR</h2>
 
-                    <p className="flex-1 text-white">2020</p>
+                    <p className="flex-1">2020</p>
                 </>
             ),
         },
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
                  
@@ -52,16 +52,16 @@ export default function IndustrialARPage() {
             ),
         },
 
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
         {
-            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-4 sm:row-span-3 lg:row-span-2", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-4 sm:row-span-3 lg:row-span-2", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHAT</h2>
-                    <p className='text-white'>Built a mobile AR prototype using Unity, AR Foundation, and ARCore that combines interactive UI, 3D models, and immersive media:</p>
+                    <h2 className="text-xl font-semibold mb-2">WHAT</h2>
+                    <p>Built a mobile AR prototype using Unity, AR Foundation, and ARCore that combines interactive UI, 3D models, and immersive media:</p>
 
-                    <ul className="list-disc pl-6 space-y-1 text-white pt-2 pb-2">
+                    <ul className="list-disc pl-6 space-y-1 pt-2 pb-2">
                         <li>Spawn and place a 3D objects on real-world surfaces using AR plane detection</li>
                         <li>Scale and position objects dynamically using a ghost preview model</li>
                         <li>Explore individual airplane & train components through interactive UI flows</li>
@@ -74,7 +74,7 @@ export default function IndustrialARPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">IMPACT</h2>
@@ -85,7 +85,7 @@ export default function IndustrialARPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black mb-2">WHY</h2>

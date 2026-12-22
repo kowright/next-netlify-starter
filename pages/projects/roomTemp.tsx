@@ -23,18 +23,18 @@ export default function MinimapPage() {
             ),
 },
 {
-    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-red-600',
+    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-[#C28AE0]',
         content: (
             <>
-            <h2 className= "text-4xl font-black text-white mb-2" > Room Temperature Digital Twin </h2>
+            <h2 className= "text-3xl font-black mb-2" > Room Temperature Digital Twin </h2>
 
-            < p className = "flex-1 text-white" > 2026 </p>
+            < p className = "flex-1 " > 2026 </p>
                 </>
             ),
 },
 
 {
-    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2", backgroundColor: 'bg-[#b9e158]',
+    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2", backgroundColor: 'bg-[#F59733]',
         content: (
             <div>
 
@@ -57,7 +57,7 @@ export default function MinimapPage() {
 GithubBox('https://github.com/kowright/temperature-humidity-digital-twin'),
     LinkedInBox(false),
 {
-    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-1 xl:row-span-1", backgroundColor: 'bg-[#F5918D]',
+    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-1 xl:row-span-1", backgroundColor: 'bg-[#8AD86E]',
         content: (
             <div>
             <h2 className= "text-xl font-semibold" > IMPACT </h2>
@@ -72,22 +72,22 @@ GithubBox('https://github.com/kowright/temperature-humidity-digital-twin'),
 
 
 
-NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
 
 
 
     {
-        colSpanClass: "col-span-2 lg:col-span-5", rowSpanClass: "row-span-3 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#f76135]',
+        colSpanClass: "col-span-2 lg:col-span-5", rowSpanClass: "row-span-3 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#FFF1B0]',
         content: (
             <div>
-            <h2 className= "text-xl font-semibold mb-2 text-white" > WHAT </h2>
+            <h2 className= "text-xl font-semibold mb-2" > WHAT/SOLUTION </h2>
             < div className='lg:space-y-4 space-y-2' >
 
-        <p className="text-white">
+        <p>
             Realtime environmental digital twin streaming live sensor temperature/humidity telemetry data from a physical room into a digital 3D room. 
             </p>
-            <p className="text-white">
+            <p>
              Blue sphere measures humidity. Red capsule measures temperature. The sphere and capsule change color from cold (blue) to hot (warm) when their respective values change in the real world as seen in the video when a blow dryer warms up the sensor. 
             </p>
 
@@ -102,10 +102,10 @@ NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
 
 
 {
-    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#FCBB21]',
+    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#F57195]',
         content: (
             <div>
-            <h2 className= "text-xl font-semibold text-black" > WHY </h2>
+            <h2 className= "text-xl font-semibold text-black" > WHY/CHALLENGE </h2>
             < div className = 'lg:space-y-4 space-y-2' >
 
 

@@ -11,7 +11,7 @@ export default function AboutPage() {
 
     const projectsForBentoGrid : BentoBoxGridItem[] = [ 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
+            colSpanClass: "col-span-2 xl:col-span-2", rowSpanClass: "row-span-3 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
         content: ( 
             <div className="h-full flex flex-col"> 
                 <h2 className="text-2xl font-black mb-2">MY STORY</h2>
@@ -63,7 +63,7 @@ export default function AboutPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
+            colSpanClass: "col-span-2 md:col-span-3 lg:col-span-4 xl:col-span-4", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
         content: ( 
             <div> 
 
@@ -80,25 +80,33 @@ export default function AboutPage() {
                 </div>
             </div> 
         ), 
-    }, 
-        
+        }, 
 
+     
 
    
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div>
-                    <h2 className="text-2xl font-black mb-2">LANGUAGES</h2>
+                    <h2 className="text-2xl font-black mb-2">TOOLS</h2>
                     <div className='flex flex-row gap-2 xl:gap-4 flex-wrap'>
-                        <SkillBadge icon={<SiTypescript size={18} color="#3178C6" />} label="TYPESCRIPT" />
-                        <SkillBadge icon={<SiJavascript size={18} color="#F7DF1E" />} label="JAVASCRIPT" />
+              
 
-                        <SkillBadge icon={<SiPython size={18} color="#3776AB" />} label="PYTHON" />
-                                                <CSharpSkillBadge />
-
-                        <SkillBadge icon={<SiCplusplus size={18} color="#A8B9CC" />} label="C++" />
-                        <SkillBadge label="SQL" />
+                        <SkillBadge icon={<SiJira size={18} color="#0052CC" />} label="JIRA" />
+                        <SkillBadge icon={<SiLinear size={18} color="#5E6AD2" />} label="LINEAR" />
+                        <SkillBadge icon={<SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />
+                        <SkillBadge icon={<FaRobot size={18} color="#000000" />} label="AI" />
+                        <SkillBadge icon={<SiDocker size={18} color="#2496ED" />} label="DOCKER" />
+                        <SkillBadge icon={<SiFigma size={18} color="#F24E1E" />} label="FIGMA" />
+                        <SkillBadge icon={<SiStorybook size={18} color="#FF4785" />} label="STORYBOOK" />
+                        <SkillBadge icon={<SiPostman size={18} color="#FF6C37" />} label="POSTMAN" />
+                        <SkillBadge icon={<SiArduino size={18} color="#00878F" />} label="ARDUINO" />
+                        <SkillBadge icon={<SiCursor size={18} color="#000000" />} label="CURSOR" />
+                        <SkillBadge icon={<SiAutodeskrevit size={18} color="#186BFF" />} label="REVIT" />
+                        <SkillBadge icon={<SiAutodesk size={18} color="#000000" />} label="NAVISWORKS" />
+                        <SkillBadge icon={<SiGit size={18} color="#F03C2E" />} label="GIT" />
+                    
 
                     </div>
                 </div>
@@ -107,15 +115,16 @@ export default function AboutPage() {
 
 
      
+           GithubBox(),
+
+        LinkedInBox(),
+        
 
         
 
-GithubBox(),
-
-LinkedInBox(),
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-4 xl:col-span-4", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className=''>
 
@@ -133,7 +142,7 @@ LinkedInBox(),
         },
 
 
-     HomeBox(),
+  
 
         {
             colSpanClass: "col-span-1 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#73B2F4]',
@@ -147,30 +156,39 @@ LinkedInBox(),
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-5", rowSpanClass: "row-span-2 md:row-span-1", backgroundColor: 'bg-pink-200',
+            colSpanClass: "col-span-1 lg:col-span-4", rowSpanClass: "row-span-2 md:row-span-2 lg:row-span-1", backgroundColor: 'bg-pink-200',
        content: ( 
             <div> 
-               <h2 className="text-2xl font-black">TOOLS</h2>
+               <h2 className="text-2xl font-black">LANGUAGES</h2>
                <div className='flex flex-row gap-2 xl:gap-4 flex-wrap'>
-                   <SkillBadge icon={<SiJira size={18} color="#0052CC" />} label="JIRA" />
-                   <SkillBadge icon={<SiLinear size={18} color="#5E6AD2" />} label="LINEAR" />
-                   <SkillBadge icon={<SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />
-                   <SkillBadge icon={<SiDocker size={18} color="#2496ED" />} label="DOCKER" />
-                   <SkillBadge icon={<SiFigma size={18} color="#F24E1E" />} label="FIGMA" />
-                   <SkillBadge icon={<SiStorybook size={18} color="#FF4785" />} label="STORYBOOK" />
-                   <SkillBadge icon={<SiPostman size={18} color="#FF6C37" />} label="POSTMAN" />
-                   <SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "ARDUINO" />
-                   <SkillBadge icon={<SiCursor size={18} color="#000000" />} label="CURSOR" />
-                   <SkillBadge icon={<SiAutodeskrevit size={18} color="#186BFF" />} label="REVIT" />
-                   <SkillBadge icon={<SiAutodesk size={18} color="#000000" />} label="NAVISWORKS" />
-                   <SkillBadge icon={<SiGit size={18} color="#F03C2E" />} label="GIT" />
-                   <SkillBadge icon={<FaRobot size={18} color="#000000" />} label="AI" />
+                   {/*<SkillBadge icon={<SiJira size={18} color="#0052CC" />} label="JIRA" />*/}
+                   {/*<SkillBadge icon={<SiLinear size={18} color="#5E6AD2" />} label="LINEAR" />*/}
+                   {/*<SkillBadge icon={<SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />*/}
+                   {/*<SkillBadge icon={<SiDocker size={18} color="#2496ED" />} label="DOCKER" />*/}
+                   {/*<SkillBadge icon={<SiFigma size={18} color="#F24E1E" />} label="FIGMA" />*/}
+                   {/*<SkillBadge icon={<SiStorybook size={18} color="#FF4785" />} label="STORYBOOK" />*/}
+                   {/*<SkillBadge icon={<SiPostman size={18} color="#FF6C37" />} label="POSTMAN" />*/}
+                   {/*<SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "ARDUINO" />*/}
+                   {/*<SkillBadge icon={<SiCursor size={18} color="#000000" />} label="CURSOR" />*/}
+                   {/*<SkillBadge icon={<SiAutodeskrevit size={18} color="#186BFF" />} label="REVIT" />*/}
+                   {/*<SkillBadge icon={<SiAutodesk size={18} color="#000000" />} label="NAVISWORKS" />*/}
+                   {/*<SkillBadge icon={<SiGit size={18} color="#F03C2E" />} label="GIT" />*/}
+                   {/*<SkillBadge icon={<FaRobot size={18} color="#000000" />} label="AI" />*/}
+                   <SkillBadge icon={<SiTypescript size={18} color="#3178C6" />} label="TYPESCRIPT" />
+                   <SkillBadge icon={<SiJavascript size={18} color="#F7DF1E" />} label="JAVASCRIPT" />
+
+                   <SkillBadge icon={<SiPython size={18} color="#3776AB" />} label="PYTHON" />
+                   <CSharpSkillBadge />
+
+                   <SkillBadge icon={<SiCplusplus size={18} color="#A8B9CC" />} label="C++" />
+                   <SkillBadge label="SQL" />
            
                </div>
             </div> 
         ), 
-    }, 
+        }, 
 
+        HomeBox(),
 
         {
             colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',

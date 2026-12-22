@@ -3,7 +3,7 @@ import Layout from "../../components/Layout";
 import { SiAutodesk, SiAutodeskrevit, SiTrimble } from "react-icons/si";
 import SkillBadge from "../../components/SkillBadge";
 import { NavBox } from "../../components/BoxUtil";
-import ImageCarousel from "../../components/ImageCarousel";
+import { ImageCarousel } from "../../components/ImageCarousel";
 
 export default function HololensPage() {
 
@@ -12,7 +12,7 @@ export default function HololensPage() {
             colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-3",
             content: (
                 <>
-                    <h2 className="text-xl font-semibold mb-2">VIDEO</h2>
+                    <h2 className="text-xl font-semibold mb-2">PICTURES</h2>
                     <div className="flex-1 rounded-lg overflow-hidden">
                         <ImageCarousel imageSources={['/hololens/20200302_141258_HoloLens.jpg', '/hololens/20200302_142920_HoloLens.jpg', '/hololens/20200302_142936_HoloLens.jpg', '/hololens/20200302_142958_HoloLens.jpg']} />
 
@@ -21,23 +21,23 @@ export default function HololensPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">HOLOLENS</h2>
+                    <h2 className="text-4xl font-black mb-2">HOLOLENS</h2>
 
-                    <p className="flex-1 text-white">2020</p>
+                    <p className="flex-1">2020</p>
                 </>
             ),
         },
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
 
 
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 sm:row-span-4 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 sm:row-span-4 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div className='space-y-2'>
                     <h2 className="text-xl font-semibold text">IMPACT</h2>
@@ -52,7 +52,7 @@ export default function HololensPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-6 lg:row-span-5 xl:row-span-4", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-6 lg:row-span-5 xl:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold">WHAT</h2>
@@ -73,7 +73,7 @@ export default function HololensPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
 
@@ -93,23 +93,23 @@ export default function HololensPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 sm:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 sm:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHY</h2>
+                    <h2 className="text-xl font-semibold mb-2">WHY</h2>
 
-                    <p className="text-white">
+                    <p>
                         Traditional coordination tools (2D drawings and desktop 3D models) limit spatial understanding, especially in dense, complex environments like airport bag rooms.
                     </p>
-                    <p className="text-white">
+                    <p>
                         Early-stage XR technology lacked mature documentation and standardized workflows, requiring experimentation to unlock its practical value.
                     </p>
 
-                    <p className="text-white">
+                    <p>
                         There was a need to improve communication with non-technical stakeholders by allowing them to experience designs at full scale.
 
                     </p>
-                    <p className="text-white">
+                    <p>
                         The construction industry benefits from enhanced safety training and visualization tools that simulate real-world conditions.
                     </p>
                 

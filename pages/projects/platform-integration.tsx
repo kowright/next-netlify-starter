@@ -3,7 +3,7 @@ import Layout from "../../components/Layout";
 import { SiJavascript, SiNodedotjs } from "react-icons/si";
 import SkillBadge from "../../components/SkillBadge";
 import { NavBox } from "../../components/BoxUtil";
-import ImageCarousel from "../../components/ImageCarousel";
+import { ImageCarousel } from "../../components/ImageCarousel";
 
 export default function PlatformIntegrationPage() {
 
@@ -27,25 +27,25 @@ export default function PlatformIntegrationPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white">PLATFORM INTEGRATION</h2>
+                    <h2 className="text-4xl font-black">PLATFORM INTEGRATION</h2>
 
-                    <p className="flex-1 text-white">2023</p>
+                    <p className="flex-1">2023</p>
                 </>
             ),
         },
 
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
-                    <h2 className="text-xl font-semibold mb-2 text-white">WHAT</h2>
-                    <p className="text-white">
+                    <h2 className="text-xl font-semibold mb-2">WHAT</h2>
+                    <p>
 
                         Built a Node.js-based prototype that automated workflow transitions across Notion - Linear - Discord using API integrations and polling:
                         <ul className="list-disc pl-6 space-y-1 pt-2 pb-2">
@@ -67,7 +67,7 @@ export default function PlatformIntegrationPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 sm:row-span-3", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 sm:row-span-3", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black xl:mb-2">WHY</h2>
@@ -95,7 +95,7 @@ export default function PlatformIntegrationPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">STACK</h2>
@@ -117,7 +117,7 @@ export default function PlatformIntegrationPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-6", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-6", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold">IMPACT</h2>

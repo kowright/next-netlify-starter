@@ -24,19 +24,19 @@ export default function ConstructionTourPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-red-600',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C28AE0]',
             content: (
                 <>
-                    <h2 className="text-4xl font-black text-white mb-2">CONSTRUCTION TOUR</h2>
+                    <h2 className="text-4xl font-black mb-2">CONSTRUCTION TOUR</h2>
 
-                    <p className="flex-1 text-white">2020</p>
+                    <p className="flex-1">2020</p>
                 </>
             ),
         },
 
-
+// TODO!! 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-2", backgroundColor: 'bg-[#b9e158]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-2", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <>
                     <h2 className="text-xl font-semibold mb-2">WHAT</h2>
@@ -47,6 +47,7 @@ export default function ConstructionTourPage() {
                         <p>Dual UI systems (body-locked and world-locked menus)</p>
                         <p> Construction timeline playback with 3D audio (play/pause controls)</p>
                                             <p> Environmental controls (e.g., day/night toggle)</p>
+             
 
             
            
@@ -56,10 +57,10 @@ export default function ConstructionTourPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F5918D]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
-                    <h2 className="text-xl font-semibold mb-2 text-white">STACK</h2>
+                    <h2 className="text-xl font-semibold mb-2">STACK</h2>
                     <div className='flex flex-row gap-2 xl:gap-4 flex-wrap'>
                     <SkillBadge icon={<SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />
                         <CSharpSkillBadge />
@@ -70,7 +71,7 @@ export default function ConstructionTourPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#f76135]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#8AD86E]',
             content: (
            
                     <>
@@ -83,7 +84,7 @@ export default function ConstructionTourPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FCBB21]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">WHY</h2>
@@ -91,7 +92,7 @@ export default function ConstructionTourPage() {
                 </div>
             ),
         },
-        NavBox('PROJECTS', '/projects', 'bg-[#779e1c]', 'View Projects Page', true),
+        NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
 
 

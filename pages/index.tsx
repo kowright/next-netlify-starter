@@ -4,7 +4,7 @@ import { BentoBoxGridItem } from "../components/BentoItemBox";
 import Layout from "../components/Layout";
 import { SiReact, SiTailwindcss, SiEmberdotjs, SiNodedotjs, SiTypescript, SiJavascript, SiUnity, SiBlazor, SiPostgresql, SiPostman, SiFigma, SiStorybook } from "react-icons/si";
 import SkillBadge from "../components/SkillBadge";
-import ImageCarousel from "../components/ImageCarousel";
+import { ImageCarousel } from "../components/ImageCarousel";
 import { CSharpSkillBadge, GithubBox, LinkedInBox, NavBox } from "../components/BoxUtil";
 import PageLinkIcon from "../components/PageLinkIcon";
 import { FaVrCardboard, FaCode } from "react-icons/fa";
@@ -15,9 +15,9 @@ export default function Home() {
     const imageSources: string[] = [
         "/the-mind/the-mind-2.jpg",
         './minimap/minimap.png',
-        './industrial-ar/train-transparent.jpg',
+        '/facilityoperator/operator1.gif',
         './modeling/skull.jpg',
-        './reality-capture/example3.jpg',
+        './reality-capture/example.jpg',
         './room-temp/roomtemp2.jpg'
     ]
 
@@ -53,7 +53,7 @@ export default function Home() {
             ariaLabel: 'View Projects Page'
         }, 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#C7D2FF]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div className="flex justify-center items-center h-full">
                     <h2 className="text-3xl font-black mb-2 text-center">CIVIL & SOFTWARE ENGINEER</h2>
@@ -131,7 +131,7 @@ export default function Home() {
         //},
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 md:row-span-3 lg:row-span-3 xl:row-span-3 2xl:row-span-3", backgroundColor: 'bg-[#27F5F5]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 md:row-span-3 lg:row-span-3 xl:row-span-3 2xl:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className="flex flex-col h-full">
                     <h2 className="text-4xl font-black mb-2">TOP SKILLS</h2>
