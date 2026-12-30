@@ -1,7 +1,7 @@
 import { BentoBoxGridItem } from "../../components/BentoItemBox";
 import Layout from "../../components/Layout";
 import SkillBadge from "../../components/SkillBadge";
-import { CSharpSkillBadge, NavBox, LinkedInBox, GithubBox } from "../../components/BoxUtil";
+import { CSharpSkillBadge, NavBox, GithubBox } from "../../components/BoxUtil";
 import { ImageCarousel } from "../../components/ImageCarousel";
 import { SiUnity, SiEclipsemosquitto, SiCplusplus } from "react-icons/si";
 
@@ -41,27 +41,26 @@ export default function SmartOperatorPage() {
         GithubBox('https://github.com/kowright/smart-building-facility-operator'),
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-7 lg:row-span-5 xl:row-span-4 2xl:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">WHAT/SOLUTION</h2>
                     <div className='lg:space-y-4 space-y-2'>
 
-                        <p>Designed and developed an interface that a facility operator could use to monitor different assets.
+                        <p>Designed an program that a facility operator could use to monitor different assets.
 
                             Key functionality included:</p>
 
-                        <p><span className="underline">Hierarchy panel:</span>
-                            It lists every asset, you can click every asset to be zoomed to it,
-                            it displays the status of the asset configured to that machinery's needs and a connected status to the broker sending over the telemetry data.
-
+                        <p><span className="underline">Elements panel:</span>
+                            On the left side, every asset is listed in the Elements panel. Every asset has its status and name displayed.
+                            The bottom has the connection status to the broker that sends the telemetry data.
                         </p>
-                        <p><span className="underline">Detailed asset panel:</span>
-                            Shows the asset's name, it's live value and unit of measurement, a graph of what the history of the incoming values, information about what unit of measurement and thresholds that the asset's status corresponds to
-                            the status of the asset according to the above measurements & thresholds and a feed time of when the last measurement came through to detect disconnection or staleness of the data feed.
+                        <p><span className="underline">Asset panel:</span>
+                            On the right side, from the top, it shows the chosen asset's name, its live value with the abbreviation of unit of measurement for that live value and a graph of the history of the incoming data. Then under the graph is the unit of measurement written out without the abbreviation and the two thresholds that the asset's status corresponds to make the status go to the warning & critical states.
+ Under the warning & critical thresholds, is the status that is calculated from the thresholds and live data. At the bottom is a feed which describes when the last measurement came through to detect disconnection or staleness of the data feed.
                         </p>
                         <p><span className="underline">Visual view:</span>
-                            Models of each asset that can be clicked in the view and the green arrow shows selection and it is zoomed on. Also upon clicking the asset (either in the view or in the hierarchy panel), the asset's detailed panel comes up. While the live feed of data comes through, the asset will change color from it's original color to yellow (warning) then to critical (red). </p>
+                            In the main view, models of each asset can be clicked in the view and the green arrow shows selection. Also upon clicking the asset (either in the view or in the Elements panel), the asset's detailed panel comes up and the asset is zoomed on. While the live feed of data comes through, the asset will change color from it's original color to yellow (warning) then to critical (red) depending on the asset's unique configuration.</p>
 
 
                     </div>
@@ -83,7 +82,7 @@ export default function SmartOperatorPage() {
 
 
         NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
-        LinkedInBox(),
+ 
 
 
 
@@ -101,23 +100,7 @@ export default function SmartOperatorPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-1 lg:row-span-1 xl:row-span-1", backgroundColor: 'bg-[#F57195]',
-            content: (
-                <div>
-                    <h2 className="text-xl font-semibold text-black">WHY/CHALLENGE</h2>
-                    <div className='lg:space-y-4 space-y-2'>
-
-                        <p className="text-black">With my interest in smart buildings, this was created to formally combine knowledge I learned from other projects about digital twins, hardware and Mosquitto to simulate what a smart building software would do.</p>
-
-
-                    </div>
-                </div>
-            ),
-        },
-
-
-        {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
+            colSpanClass: "col-span-2 lg:col-span-2 xl:col-span-3", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
 
@@ -138,6 +121,24 @@ export default function SmartOperatorPage() {
                 </div>
             ),
         },
+
+
+
+        {
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 lg:row-span-1 xl:row-span-1", backgroundColor: 'bg-[#F57195]',
+            content: (
+                <div>
+                    <h2 className="text-xl font-semibold text-black">WHY/CHALLENGE</h2>
+                    <div className='lg:space-y-4 space-y-2'>
+
+                        <p className="text-black">With my interest in smart buildings, this was created to formally combine knowledge I learned from other projects about digital twins, hardware and Mosquitto to simulate what a smart building software would do.</p>
+
+
+                    </div>
+                </div>
+            ),
+        },
+
 
 
 

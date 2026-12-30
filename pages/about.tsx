@@ -161,19 +161,7 @@ export default function AboutPage() {
             <div> 
                <h2 className="text-2xl font-black">LANGUAGES</h2>
                <div className='flex flex-row gap-2 xl:gap-4 flex-wrap'>
-                   {/*<SkillBadge icon={<SiJira size={18} color="#0052CC" />} label="JIRA" />*/}
-                   {/*<SkillBadge icon={<SiLinear size={18} color="#5E6AD2" />} label="LINEAR" />*/}
-                   {/*<SkillBadge icon={<SiUnity size={18} color="#FFFFFF" />} label="UNITY" invert />*/}
-                   {/*<SkillBadge icon={<SiDocker size={18} color="#2496ED" />} label="DOCKER" />*/}
-                   {/*<SkillBadge icon={<SiFigma size={18} color="#F24E1E" />} label="FIGMA" />*/}
-                   {/*<SkillBadge icon={<SiStorybook size={18} color="#FF4785" />} label="STORYBOOK" />*/}
-                   {/*<SkillBadge icon={<SiPostman size={18} color="#FF6C37" />} label="POSTMAN" />*/}
-                   {/*<SkillBadge icon={ <SiArduino size = { 18 } color = "#00878F" />} label = "ARDUINO" />*/}
-                   {/*<SkillBadge icon={<SiCursor size={18} color="#000000" />} label="CURSOR" />*/}
-                   {/*<SkillBadge icon={<SiAutodeskrevit size={18} color="#186BFF" />} label="REVIT" />*/}
-                   {/*<SkillBadge icon={<SiAutodesk size={18} color="#000000" />} label="NAVISWORKS" />*/}
-                   {/*<SkillBadge icon={<SiGit size={18} color="#F03C2E" />} label="GIT" />*/}
-                   {/*<SkillBadge icon={<FaRobot size={18} color="#000000" />} label="AI" />*/}
+
                    <SkillBadge icon={<SiTypescript size={18} color="#3178C6" />} label="TYPESCRIPT" />
                    <SkillBadge icon={<SiJavascript size={18} color="#F7DF1E" />} label="JAVASCRIPT" />
 

@@ -65,15 +65,15 @@ export default function PortfolioPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold">WHAT</h2>
 
-                    <p>Created a public portfolio website to showcase projects and skills I have gained over the years for others to explore and learn. It was inspired by Neo-Brutalist style and bento box UI organization (design, layout and information will change as it is updated so pictures may not reflect current website). Key features:
-                        Curated user experience with micro-animtions on icons, affordances on the link buttons to show what buttons go to different pages, accessible and simple design to navigate through website.
+                    <p>This is a  public portfolio website to showcase projects and skills I have gained over the years. It was inspired by Neo-Brutalist style and bento box UI organization; the design, layout and information will change as it is updated so pictures may not reflect current website.</p>
+                <p>This is a curated user experience with micro-animations on icons, navigational affordances while featuring a creative, simple but professional design on every page.</p>
 
-                    </p>
+                    
 
                 </div>
             ),
@@ -81,18 +81,15 @@ export default function PortfolioPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold mb-2">WHY</h2>
 
                     <p>
-                        Wanted to recreate my portfolio with my own skills rather than a website builder to show viewers what I've done and wwhat I'm working on.
+                        I wanted to recreate my portfolio with a better design and try using Next.js to create it. 
                         </p>
-                    <p>
-                        Creating a website gave me more control over when the website was up, allowed me to have more freedom to change what I wanted and I could exercise more creativity of how the website looked. 
-                    </p>
-
+                 
                 
                 </div>
             ),
@@ -109,7 +106,7 @@ export default function PortfolioPage() {
                     <h2 className="text-xl font-semibold text">IMPACT</h2>
                     <p>A responsive website created by me that can be continuously updated.</p>
                     <p>A more cost-effective solution to website builders.</p>
-                    <p>Explored the Next.js framework and am more similar with those workflows.</p>
+                    <p>Explored the Next.js framework and now I am more similar with it.</p>
                 </div>
             ),
         },

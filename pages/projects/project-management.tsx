@@ -34,7 +34,7 @@ export default function ProjectManagementTool() {
     
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold">WHAT</h2>
@@ -68,7 +68,7 @@ export default function ProjectManagementTool() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold xl:mb-2">WHY</h2>

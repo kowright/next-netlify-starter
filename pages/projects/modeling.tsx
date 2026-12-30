@@ -72,7 +72,7 @@ export default function ModelingPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">WHAT</h2>
@@ -82,7 +82,7 @@ export default function ModelingPage() {
             ),
         },
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black mb-2">WHY</h2>
@@ -92,15 +92,7 @@ export default function ModelingPage() {
             ),
         },
 
-        {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-2", backgroundColor: 'bg-[#8AD86E]',
-            content: (
-                <div>
-                    <h2 className="text-xl font-semibold mb-2">IMPACT</h2>
-                    <p>My exposure and interest in computer aided modeling allowed me to have a more desirable candidacy for certain roles, be invested in at a company or have knowledge that led me to understand other job roles to better work together.</p>
-                </div>
-            ),
-        },
+       
 
 
 

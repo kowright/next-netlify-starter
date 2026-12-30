@@ -42,7 +42,7 @@ export default function BidirectionalPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-3 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">WHAT/SOLUTION</h2>
@@ -107,7 +107,7 @@ export default function BidirectionalPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 sm:row-span-1", backgroundColor: 'bg-[#F57195]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-2 sm:row-span-1 lg:row-span-1", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold text-black xl:mb-2">WHY/CHALLENGE</h2>

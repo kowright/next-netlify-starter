@@ -37,7 +37,7 @@ export default function HololensPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 sm:row-span-4 lg:row-span-4 xl:row-span-3", backgroundColor: 'bg-[#8AD86E]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-5 sm:row-span-3", backgroundColor: 'bg-[#8AD86E]',
             content: (
                 <div className='space-y-2'>
                     <h2 className="text-xl font-semibold text">IMPACT</h2>
@@ -52,7 +52,7 @@ export default function HololensPage() {
 
 
         {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-6 lg:row-span-5 xl:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-7 lg:row-span-5 xl:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
                     <h2 className="text-xl font-semibold">WHAT</h2>
@@ -95,9 +95,11 @@ export default function HololensPage() {
         {
             colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 sm:row-span-3 xl:row-span-2", backgroundColor: 'bg-[#F57195]',
             content: (
-                <div className='lg:space-y-4 space-y-2'>
-                    <h2 className="text-xl font-semibold mb-2">WHY</h2>
+                <div>
+                  <h2 className="text-xl font-semibold mb-2">WHY</h2>
 
+                <div className='lg:space-y-4 space-y-2'>
+                  
                     <p>
                         Traditional coordination tools (2D drawings and desktop 3D models) limit spatial understanding, especially in dense, complex environments like airport bag rooms.
                     </p>
@@ -113,6 +115,7 @@ export default function HololensPage() {
                         The construction industry benefits from enhanced safety training and visualization tools that simulate real-world conditions.
                     </p>
                 
+                    </div>
                 </div>
             ),
         },

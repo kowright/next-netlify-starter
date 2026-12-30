@@ -13,47 +13,38 @@ const mediaItems: CarouselMediaItem[] = [
     {
         type: "image",
         src: "/the-mind/the-mind-1.jpg",
-        alt: "Home screen showing players list", // TODO FIX
     },
     {
         type: "image",
         src: "/the-mind/the-mind-2.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-3.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-4.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-5.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-6.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-7.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-8.jpg",
-        alt: "Active game screen",
     },
     {
         type: "image",
         src: "/the-mind/the-mind-9.jpg",
-        alt: "Active game screen",
     },
 ];
 export default function TheMindPage() {
@@ -94,11 +85,11 @@ export default function TheMindPage() {
         NavBox('PROJECTS', '/projects', 'bg-[#28B2F4]', 'View Projects Page'),
 
         {
-            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-7 lg:row-span-4", backgroundColor: 'bg-[#FFF1B0]',
+            colSpanClass: "col-span-2 lg:col-span-4", rowSpanClass: "row-span-7 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">WHAT/SOLUTION</h2>
-                    <p className=" mb-2">Built a real-time multiplayer implementation of The Mind card game using React Native and a Node.js WebSocket server. To win, all players must put down their cards in numerical order without communicating with each other over 12 levels where each level, players get more cards in their hand to put down- making it harder to make the discard deck stay in order.</p>
+                    <p className=" mb-2">Built a real-time multiplayer implementation of The Mind card game using React Native, Node.js WebSocket server and Expo. To win, all players must put down their cards in numerical order without communicating with each other over 12 levels where each level, players get more cards in their hand to put down- making it harder to make the discard deck stay in order.</p>
                     <p className=" mb-2">Key features:</p>
 
                     <div className='lg:space-y-4 space-y-2'>
@@ -113,7 +104,7 @@ export default function TheMindPage() {
         },
 
         {
-            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1 lg:row-span-2", backgroundColor: 'bg-[#F59733]',
+            colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1", backgroundColor: 'bg-[#F59733]',
             content: (
                 <div>
                     <h2 className="text-xl font-semibold mb-2">STACK</h2>
@@ -124,7 +115,6 @@ export default function TheMindPage() {
           
                         <SkillBadge icon={<SiTypescript size={18} color="#3178C6" />} label="TYPESCRIPT" />
                         <SkillBadge icon={<SiNodedotjs size={18} color="#5FA04E" />} label="NODE.JS" />
-                        <SkillBadge label="EXPO" />
 
 
                     </div>

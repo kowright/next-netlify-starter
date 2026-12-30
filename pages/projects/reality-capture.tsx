@@ -77,6 +77,32 @@ export default function RealityCapturePage() {
         LinkedInBox(true),
 
         {
+            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
+            content: (
+                <div className='lg:space-y-4 space-y-2'>
+                    <h2 className="text-xl font-semibold">WHAT</h2>
+
+                    <p>Collaborated with a team of interns to perform comprehensive surveying and reality capture of an office building and surrounding infrastructure over a full summer.</p>
+                    <p>Conducted internal and external scans using robotic total stations, laser scanners, GPS systems, and drone-captured terrain data.</p>
+                    <p>Processed and registered point cloud data to create a cohesive, geolocated digital representation of the site.</p>
+                    <p>
+                        Performed laser scanning of a historic wine ruin in California to document its current condition and support future restoration and modeling efforts.{" "}
+                        <a
+                            href="https://www.independentnews.com/magazine/capturing-the-past-historic-livermore-winery-building-lives-on-in-a-3d-point-cloud/article_8e3ec4d2-26e5-11e8-8506-d749214d53a7.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-blue-600 underline hover:text-blue-300"
+                        >
+                            Read Article
+                        </a>
+                    </p>
+                    <p> Utilized Revit to model architectural and structural elements and Edgewise to generate MEP systems from scan data.</p>
+                </div>
+            ),
+        },
+
+
+        {
             colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#F57195]',
             content: (
                 <div className='lg:space-y-4 space-y-2'>
@@ -107,30 +133,6 @@ export default function RealityCapturePage() {
 
 
 
-        {
-            colSpanClass: "col-span-2 lg:col-span-3", rowSpanClass: "row-span-4 lg:row-span-3", backgroundColor: 'bg-[#FFF1B0]',
-            content: (
-                <div className='lg:space-y-4 space-y-2'>
-                    <h2 className="text-xl font-semibold">WHAT</h2>
-
-                    <p>Collaborated with a team of interns to perform comprehensive surveying and reality capture of an office building and surrounding infrastructure over a full summer.</p>
-                    <p>Conducted internal and external scans using robotic total stations, laser scanners, GPS systems, and drone-captured terrain data.</p>
-                    <p>Processed and registered point cloud data to create a cohesive, geolocated digital representation of the site.</p>
-                    <p>
-                        Performed laser scanning of a historic wine ruin in California to document its current condition and support future restoration and modeling efforts.{" "}
-                        <a
-                            href="https://www.independentnews.com/magazine/capturing-the-past-historic-livermore-winery-building-lives-on-in-a-3d-point-cloud/article_8e3ec4d2-26e5-11e8-8506-d749214d53a7.html"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-blue-600 underline hover:text-blue-300"
-                        >
-                            Read Article
-                        </a>
-                    </p>
-                    <p> Utilized Revit to model architectural and structural elements and Edgewise to generate MEP systems from scan data.</p>
-                </div>
-            ),
-        },
 
 
 

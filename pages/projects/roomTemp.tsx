@@ -23,7 +23,7 @@ export default function MinimapPage() {
             ),
 },
 {
-    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-2 lg:row-span-1", backgroundColor: 'bg-[#C28AE0]',
+    colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-1 lg:row-span-1", backgroundColor: 'bg-[#C28AE0]',
         content: (
             <>
             <h2 className= "text-3xl font-black mb-2" > Room Temperature Digital Twin </h2>
@@ -78,7 +78,7 @@ GithubBox('https://github.com/kowright/temperature-humidity-digital-twin'),
 
 
     {
-        colSpanClass: "col-span-2 lg:col-span-5", rowSpanClass: "row-span-3 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#FFF1B0]',
+        colSpanClass: "col-span-2 lg:col-span-5", rowSpanClass: "row-span-3 lg:row-span-2 xl:row-span-2 2xl:row-span-1", backgroundColor: 'bg-[#FFF1B0]',
         content: (
             <div>
             <h2 className= "text-xl font-semibold mb-2" > WHAT/SOLUTION </h2>
@@ -102,10 +102,10 @@ GithubBox('https://github.com/kowright/temperature-humidity-digital-twin'),
 
 
 {
-    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2 xl:row-span-1", backgroundColor: 'bg-[#F57195]',
+    colSpanClass: "col-span-2 lg:col-span-1", rowSpanClass: "row-span-1 lg:row-span-2 xl:row-span-2 2xl:row-span-2", backgroundColor: 'bg-[#F57195]',
         content: (
             <div>
-            <h2 className= "text-xl font-semibold text-black" > WHY/CHALLENGE </h2>
+            <h2 className= "text-xl font-semibold text-black" > WHY </h2>
             < div className = 'lg:space-y-4 space-y-2' >
 
 
