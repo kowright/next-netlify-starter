@@ -49,16 +49,6 @@ const mediaItems: CarouselMediaItem[] = [
 ];
 export default function TheMindPage() {
 
-    const imageSources: string[] = [
-        "/the-mind/the-mind-1.jpg",
-        "/the-mind/the-mind-2.jpg",
-        "/the-mind/the-mind-3.jpg",
-        "/the-mind/the-mind-4.jpg",
-        "/the-mind/the-mind-5.jpg",
-        "/the-mind/the-mind-6.jpg",
-        "/the-mind/the-mind-7.jpg",
-    ]
-
     const projectsForBentoGrid: BentoBoxGridItem[] = [
         {
             colSpanClass: "col-span-2 lg:col-span-2", rowSpanClass: "row-span-3 lg:row-span-3", 
